@@ -43,6 +43,7 @@ class Album {
         form.method = "post"
         form.target = "_blank"
         form.id = "importer"
+        form.style.display = "none"
 
         var name = document.createElement("input");
         name.name = "name";
