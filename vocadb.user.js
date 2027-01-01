@@ -9,7 +9,7 @@
 
 const TARGET_SELECTOR = ".tracklist-track";
 const CHECK_INTERVAL = 500; // Check every 500ms
-const MAX_WAIT = 10000; // Stop after 10 seconds (10,000ms)
+const MAX_WAIT = 100000; // Stop after 100 seconds (100,000ms)
 let elapsedTime = 0;
 const KARENT_MBID = "dae5c6a3-7d3b-4735-9851-4a7c1bb74f98";
 
