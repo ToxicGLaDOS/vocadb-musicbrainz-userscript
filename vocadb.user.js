@@ -79,20 +79,22 @@ class Album {
         type.value = this.type;
         form.appendChild(type);
 
-        var label = document.createElement("input");
-        label.value = this.labels.name;
-        label.name = 'labels.0.name';
-        form.appendChild(label);
+        if (this.labels != null) {
+            var label = document.createElement("input");
+            label.value = this.labels.name;
+            label.name = 'labels.0.name';
+            form.appendChild(label);
 
-        var labelMBID = document.createElement("input");
-        labelMBID.name = 'labels.0.mbid';
-        labelMBID.value = this.labels.mbid;
-        form.appendChild(labelMBID);
+            var labelMBID = document.createElement("input");
+            labelMBID.name = 'labels.0.mbid';
+            labelMBID.value = this.labels.mbid;
+            form.appendChild(labelMBID);
 
-        var catalogNumber = document.createElement("input");
-        catalogNumber.name = 'labels.0.catalog_number';
-        catalogNumber.value = this.labels.catalogNumber;
-        form.appendChild(catalogNumber);
+            var catalogNumber = document.createElement("input");
+            catalogNumber.name = 'labels.0.catalog_number';
+            catalogNumber.value = this.labels.catalogNumber;
+            form.appendChild(catalogNumber);
+        }
 
 
         for (const track of this.tracks) {
@@ -306,7 +308,6 @@ function main () {
 
     addImportButton();
 }
-
 
 // Poll to see if TARGET_SELECTOR is loaded yet
 const intervalId = setInterval(() => {
